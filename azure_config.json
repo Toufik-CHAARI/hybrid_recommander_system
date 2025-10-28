@@ -1,0 +1,35 @@
+{
+  "deployment": {
+    "resource_group": "collaborative-filtering-rg",
+    "location": "East US",
+    "function_app_name": "collab-filtering-func",
+    "storage_account_name": "collabfilteringstorage",
+    "app_service_plan": "collab-filtering-plan"
+  },
+  "function_app": {
+    "runtime": "python",
+    "runtime_version": "3.9",
+    "functions_version": "4",
+    "os_type": "Linux",
+    "sku": "Consumption"
+  },
+  "settings": {
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "FUNCTIONS_EXTENSION_VERSION": "~4",
+    "DATA_BASE_DIR": "/home/site/wwwroot/data",
+    "MODEL_DIR": "/home/site/wwwroot/data/models",
+    "WEBSITE_RUN_FROM_PACKAGE": "1"
+  },
+  "cors": {
+    "allowed_origins": ["*"]
+  },
+  "performance": {
+    "memory_size": 1536,
+    "function_timeout": 300,
+    "always_on": false
+  },
+  "monitoring": {
+    "application_insights": true,
+    "log_level": "Information"
+  }
+}
