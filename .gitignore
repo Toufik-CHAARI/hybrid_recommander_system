@@ -31,7 +31,7 @@ env.bak/
 venv.bak/
 .conda/
 
-# Data files (large files should use Git LFS)
+# Data files (exclude all data files)
 data/
 models/
 *.pickle
