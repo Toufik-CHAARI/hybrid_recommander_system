@@ -1,0 +1,16 @@
+# Git LFS configuration
+*.pickle filter=lfs diff=lfs merge=lfs -text
+*.pkl filter=lfs diff=lfs merge=lfs -text
+*.parquet filter=lfs diff=lfs merge=lfs -text
+*.npz filter=lfs diff=lfs merge=lfs -text
+*.h5 filter=lfs diff=lfs merge=lfs -text
+*.hdf5 filter=lfs diff=lfs merge=lfs -text
+
+# Ensure CSV files are treated as text
+*.csv text
+
+# Ensure JSON files are treated as text
+*.json text
+
+# Ensure Python files are treated as text
+*.py text
