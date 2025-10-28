@@ -1,0 +1,16 @@
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+__pycache__
+data/
+models/
+perso/
+
+# Azure settings with sensitive data
+azure_app_settings_prod.json
+*.key
+*.pem
